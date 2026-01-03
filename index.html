@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Resume Builder</title>
+    <link rel="icon" href="kratos.jpg">
+    <link rel="stylesheet" href="resume builder.css">
+</head>
+<body>
+<nav>
+    <a onclick="showPage('home')">Home</a>
+    <a onclick="showPage('about')">About</a>
+    <a onclick="showPage('register')">Create Resume</a>
+    <a onclick="showPage('contact us')">Contact Us</a>
+</nav>
+<center>
+<h1>Resume Builder</h1>
+</center>
+<div class="container">
+    <div id="home" class="page active">
+        <h1>Build Your Resume Here</h1>
+        <p>
+            This is a beginner friendly resume builder website
+            created using HTML, CSS and JavaScript.<br>
+            Build a Winning Resume in Minutes<br>
+            Architect Your Career with the World’s Most Advanced AI Resume Builder<br>
+        </p>
+        <h1>Why Choose Us</h1>
+        <p>
+            AI Content Generation: Stuck on how to describe your role? Our AI suggests high-impact achievement bullets based on your job title.<br>
+            Real-Time Strength Meter: Get a "Resume Score" as you build. Our system tells you exactly what’s missing—whether it’s more keywords or a stronger summary.<br>
+            Multi-Format Export: Download in PDF, Word, or JSON (for tech roles) instantly.<br>
+            QR Code Integration: Every resume comes with a unique, secure QR code. Recruiters can scan to view your digital portfolio or LinkedIn profile instantly.<br>
+            Privacy First: Your data is encrypted with 2026 security standards. We never sell your personal information to third parties.
+        </p>
+        <h1>Problem & Solution</h1>
+        <p>
+           <h3>Why traditional resumes fail:</h3><br>
+               75% of resumes are rejected by ATS (Applicant Tracking Systems) before a human even sees them.<br>
+               Formatting issues in Word documents often break during upload.<br>
+               <h3>How we solve it:</h3><br>
+               ATS-Gold Standard: Our templates are pre-tested against the latest 2026 screening algorithms.<br>
+               Dynamic Formatting: Swap templates with one click without losing your data or ruining the layout.
+        </p>
+        <h1>Detailed Step-by-Step Guide</h1>
+        <p>
+            <b>Choose Your Path:</b> Start from scratch or upload your old resume for a 2026 makeover.<br>
+            <b>Expert Guidance:</b> Follow our step-by-step prompts that guide you through Skills, Experience, and Education sections.<br>
+           <b>Visual Polish:</b> Use our built-in design tool to change colors, fonts, and spacing—no design skills required.<br>
+            <b>Final Audit:</b> Run the "Auto-Optimizer" to fix spelling, grammar, and keyword density.<br>
+           <b>Go Live:</b> Download your file and start applying!
+
+        </p>
+    </div>
+    <div id="about" class="page">
+        <h1>About</h1>
+        <p>
+            This project helps students create a simple resume.
+            It uses basic HTML for structure, CSS for styling
+            and JavaScript for interaction.<br>
+            Mobile Friendly: Since many users check sites on phones, ensure your buttons are large enough to tap easily.<br>
+            Trust Factors: Adding a line like "Trusted by students from top Universities" adds credibility.<br>
+            Action Verbs: Use words like "Accelerate," "Transform," and "Optimize" to make the content feel more energetic.<br>
+        </p>
+        <h1>Why this Resume Builder website is great:</h1>
+        <p>
+            <b>Professional Tone:</b> It uses high-level vocabulary like "Neural-Matching," "Zero-Learning-Curve," and "ATS-Optimized."<br>
+            <b>Trust Factors:</b> It mentions privacy and the year 2026 to show it is up-to-date.<br>
+           <b>Modern Layout:</b> It uses a grid for features and a statistics bar to make the "About" page look like a real corporate site.<br>
+        </p>
+    </div>
+    <div id="register" class="page">
+        <h2>Enter Your Details</h2>
+        <form onsubmit="createResume(event)">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Email" required>
+            <textarea id="aboutYou" placeholder="About You"></textarea>
+            <textarea id="profile" placeholder="profile"></textarea>
+            <input type="text" id="skills" placeholder="Skills">
+            <textarea id="projects" placeholder="Projects"></textarea>
+            <textarea id="contact" placeholder="Contact"></textarea>
+            <button type="submit">Create Resume</button>
+        </form>
+        <div id="output"></div>
+    </div>
+    <div id="contact us" class="page">
+        <h1>Contact Us</h1>
+        <p>Email: resume@gmail.com</p>
+        <p>Phone: 9876543210</p>
+    </div>
+</div>
+<script src="resume builder.js"></script>
+</body>
+</html>
